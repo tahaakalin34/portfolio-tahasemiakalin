@@ -659,5 +659,5 @@ requestAnimationFrame(function(){
   var eb=$('[data-scramble].hi');if(eb)scramble(eb);
 });
 window.__TSA_OK=true;
-try{console.log('%cTAHA SEMİ AKALIN%c night-signal edition · single file · vanilla JS\nGitHub → https://github.com/tahaakalin34','color:#FFC85C;font-weight:bold;font-size:14px','color:#ABA6DE');}catch(e){}
+try{console.log('%cTAHA SEMİ AKALIN%c night-signal edition · modular · vanilla JS\nGitHub → https://github.com/tahaakalin34','color:#FFC85C;font-weight:bold;font-size:14px','color:#ABA6DE');}catch(e){}
 })();
